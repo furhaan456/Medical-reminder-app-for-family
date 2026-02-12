@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="medicine_name_hint">Medicine Name</string>
+    <string name="dosage_hint">Dosage (Optional)</string>
+    <string name="save">Save</string>
+    <string name="mark_taken">Mark Taken</string>
+    <string name="taken">Taken</string>
+    <string name="time_label">Time:</string>
+    <string name="select_time">Select Time</string>
+    <string name="daily_reminder">Daily Reminder</string>
+    <string name="notification_channel_name">Medicine Reminders</string>
+    <string name="notification_channel_description">Notifications for medicine reminders</string>
+    <string name="no_medicines_added">No medicines added yet</string>
+</resources>

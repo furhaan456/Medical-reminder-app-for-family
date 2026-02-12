@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="dashboard_background">#F4F8FB</color>
+    <color name="gray">#FF808080</color>
+    <color name="primary_blue">#4A90E2</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_dark">#2D3436</color>
+    <color name="text_light">#636E72</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="daily_reminder">Daily Reminder</string>
+    <string name="dosage_hint">Dosage (Optional)</string>
+    <string name="mark_taken">Mark Taken</string>
+    <string name="medicine_name_hint">Medicine Name</string>
+    <string name="no_medicines_added">No medicines added yet</string>
+    <string name="notification_channel_description">Notifications for medicine reminders</string>
+    <string name="notification_channel_name">Medicine Reminders</string>
+    <string name="save">Save</string>
+    <string name="select_time">Select Time</string>
+    <string name="taken">Taken</string>
+    <string name="time_label">Time:</string>
+    <style name="Theme.MedicineReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+    </style>
+</resources>

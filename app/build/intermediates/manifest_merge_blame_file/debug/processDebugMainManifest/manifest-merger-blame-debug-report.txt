@@ -1,0 +1,187 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.medicinereminder"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Notifications (Android 13+) -->
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:6:5-77
+12-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:6:22-74
+13
+14    <!-- Alarms -->
+15    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+15-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:9:5-79
+15-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:9:22-76
+16
+17    <!-- For rescheduling alarms after reboot -->
+18    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+18-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:12:5-81
+18-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:12:22-78
+19
+20    <!-- Optional: helps keep CPU awake while scheduling/processing -->
+21    <uses-permission android:name="android.permission.WAKE_LOCK" />
+21-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:15:5-68
+21-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:15:22-65
+22
+23    <!-- For notification vibration -->
+24    <uses-permission android:name="android.permission.VIBRATE" />
+24-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:18:5-66
+24-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:18:22-63
+25
+26    <!-- For full-screen alarm notifications -->
+27    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+27-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:21:5-81
+27-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:21:22-78
+28
+29    <permission
+29-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+30        android:name="com.example.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.example.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:23:5-59:19
+36        android:allowBackup="true"
+36-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:24:9-35
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+40        android:icon="@mipmap/ic_launcher"
+40-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:25:9-43
+41        android:label="@string/app_name"
+41-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:26:9-41
+42        android:roundIcon="@mipmap/ic_launcher_round"
+42-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:27:9-54
+43        android:supportsRtl="true"
+43-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:28:9-35
+44        android:theme="@style/Theme.MedicineReminder" >
+44-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:29:9-54
+45        <activity
+45-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:31:9-38:20
+46            android:name="com.example.medicinereminder.MainActivity"
+46-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:32:13-41
+47            android:exported="true" >
+47-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:33:13-36
+48            <intent-filter>
+48-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:34:13-37:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:35:17-69
+49-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:35:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:36:17-77
+51-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:36:27-74
+52            </intent-filter>
+53        </activity>
+54        <activity
+54-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:40:9-43:58
+55            android:name="com.example.medicinereminder.AddMedicineActivity"
+55-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:41:13-48
+56            android:exported="false"
+56-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:42:13-37
+57            android:parentActivityName="com.example.medicinereminder.MainActivity" />
+57-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:43:13-55
+58        <activity
+58-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:45:9-48:58
+59            android:name="com.example.medicinereminder.ProfileActivity"
+59-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:46:13-44
+60            android:exported="false"
+60-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:47:13-37
+61            android:parentActivityName="com.example.medicinereminder.MainActivity" />
+61-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:48:13-55
+62
+63        <receiver
+63-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:50:9-57:20
+64            android:name="com.example.medicinereminder.ReminderReceiver"
+64-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:51:13-45
+65            android:enabled="true"
+65-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:52:13-35
+66            android:exported="false" >
+66-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:53:13-37
+67            <intent-filter>
+67-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:54:13-56:29
+68                <action android:name="android.intent.action.BOOT_COMPLETED" />
+68-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:55:17-79
+68-->D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:55:25-76
+69            </intent-filter>
+70        </receiver>
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.example.medicinereminder.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+84                android:value="androidx.startup" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+85        </provider>
+86
+87        <receiver
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+88            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+89            android:directBootAware="false"
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+90            android:enabled="true"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+91            android:exported="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+92            android:permission="android.permission.DUMP" >
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+94                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+97                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+100                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+103                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+104            </intent-filter>
+105        </receiver>
+106    </application>
+107
+108</manifest>

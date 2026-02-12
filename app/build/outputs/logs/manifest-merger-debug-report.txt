@@ -1,0 +1,341 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:2:1-60:12
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:2:1-60:12
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:2:1-60:12
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:2:1-60:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b1d694c75661e872a5da53aa1b4b6179\workspace\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\58d307561ee9dad1ba6600f2a46daa22\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c31402226ebd87fde9203c7f8e1e14de\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\75edd4f1dfb0468742abd6fb7b324690\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1d8ce143651a182dc9e6afe7068aed55\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5d04c4aa27ba01619e9b2f82fbee0ec7\workspace\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e9bf0609ca31797651524d3a4ea0d954\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\94ba21b5add9e74d6ffff556bf3b48e4\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\954389a80033f9c4c62ae08585dd6a52\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\cfd4610921634c3530e80d9b938515de\workspace\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5a63456cfca7c86ccb18266bc6d40fa4\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a1982047df7a0273bf97c277f2d6d34f\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2548de7680bfed056c5386c17466ff06\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\f8694242f073098ae5c0aec447a6afae\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\feee501efd2271567b98bc8700e00717\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\16c414cf9a7028973a814ec147850b16\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\ce8f3cfea629d847973b26e1b139db48\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\fa420bd87ea88813595cdf2032a535e4\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2104518f93d34e3a6f54671f77d793f5\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\03dc36e3b816cc4d924e0e2993718580\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\505a7959842485567223d4d158c993ea\workspace\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\9585838769d2c63d4e350692e6b25372\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a9435a4aa9a4c43bf4b4b00998143686\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\497d5313d9e60343ed902fa14600c398\workspace\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\eb4d5e9477425209c19de86c662cab21\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5e7d134f6c6774488ccd531d2bafc06c\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\822895ce12056940d603f119c3dd6fc8\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\0d777924aafdd8b9b407d97ff8d67ab5\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4886a4dc19d116feb21d873419c53c4d\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\845edc6508f9e3e35fea6aaeae2aaf2b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\8944fcebff4517b4e4fff5a20e8cf93b\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c353612084810f6cce5792fb4187c474\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\af4c02bdb7492b65e8c45c0177bf6778\workspace\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a4b7a47eff9aeeffc694b38d092a47f8\workspace\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:3:5-43
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:6:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:12:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:15:5-68
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:15:22-65
+uses-permission#android.permission.VIBRATE
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:18:5-66
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:18:22-63
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:21:5-81
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:21:22-78
+application
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:23:5-59:19
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:23:5-59:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\822895ce12056940d603f119c3dd6fc8\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\822895ce12056940d603f119c3dd6fc8\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:28:9-35
+	android:label
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:26:9-41
+	android:roundIcon
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:27:9-54
+	android:icon
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:25:9-43
+	android:allowBackup
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:24:9-35
+	android:theme
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:29:9-54
+activity#com.example.medicinereminder.MainActivity
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:31:9-38:20
+	android:exported
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:33:13-36
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:32:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:34:13-37:29
+action#android.intent.action.MAIN
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:35:17-69
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:35:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:36:17-77
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:36:27-74
+activity#com.example.medicinereminder.AddMedicineActivity
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:40:9-43:58
+	android:parentActivityName
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:43:13-55
+	android:exported
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:42:13-37
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:41:13-48
+activity#com.example.medicinereminder.ProfileActivity
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:45:9-48:58
+	android:parentActivityName
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:48:13-55
+	android:exported
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:47:13-37
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:46:13-44
+receiver#com.example.medicinereminder.ReminderReceiver
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:50:9-57:20
+	android:enabled
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:52:13-35
+	android:exported
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:53:13-37
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:51:13-45
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:54:13-56:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:55:17-79
+	android:name
+		ADDED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml:55:25-76
+uses-sdk
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b1d694c75661e872a5da53aa1b4b6179\workspace\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b1d694c75661e872a5da53aa1b4b6179\workspace\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\58d307561ee9dad1ba6600f2a46daa22\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\58d307561ee9dad1ba6600f2a46daa22\workspace\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c31402226ebd87fde9203c7f8e1e14de\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c31402226ebd87fde9203c7f8e1e14de\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\75edd4f1dfb0468742abd6fb7b324690\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\75edd4f1dfb0468742abd6fb7b324690\workspace\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1d8ce143651a182dc9e6afe7068aed55\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1d8ce143651a182dc9e6afe7068aed55\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5d04c4aa27ba01619e9b2f82fbee0ec7\workspace\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5d04c4aa27ba01619e9b2f82fbee0ec7\workspace\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e9bf0609ca31797651524d3a4ea0d954\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e9bf0609ca31797651524d3a4ea0d954\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\94ba21b5add9e74d6ffff556bf3b48e4\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\94ba21b5add9e74d6ffff556bf3b48e4\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\954389a80033f9c4c62ae08585dd6a52\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\954389a80033f9c4c62ae08585dd6a52\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\cfd4610921634c3530e80d9b938515de\workspace\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\cfd4610921634c3530e80d9b938515de\workspace\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5a63456cfca7c86ccb18266bc6d40fa4\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5a63456cfca7c86ccb18266bc6d40fa4\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a1982047df7a0273bf97c277f2d6d34f\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a1982047df7a0273bf97c277f2d6d34f\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2548de7680bfed056c5386c17466ff06\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2548de7680bfed056c5386c17466ff06\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\f8694242f073098ae5c0aec447a6afae\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\f8694242f073098ae5c0aec447a6afae\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\feee501efd2271567b98bc8700e00717\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\feee501efd2271567b98bc8700e00717\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\16c414cf9a7028973a814ec147850b16\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\16c414cf9a7028973a814ec147850b16\workspace\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\ce8f3cfea629d847973b26e1b139db48\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\ce8f3cfea629d847973b26e1b139db48\workspace\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\fa420bd87ea88813595cdf2032a535e4\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\fa420bd87ea88813595cdf2032a535e4\workspace\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2104518f93d34e3a6f54671f77d793f5\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2104518f93d34e3a6f54671f77d793f5\workspace\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\03dc36e3b816cc4d924e0e2993718580\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\03dc36e3b816cc4d924e0e2993718580\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\505a7959842485567223d4d158c993ea\workspace\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\505a7959842485567223d4d158c993ea\workspace\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\9585838769d2c63d4e350692e6b25372\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\9585838769d2c63d4e350692e6b25372\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a9435a4aa9a4c43bf4b4b00998143686\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a9435a4aa9a4c43bf4b4b00998143686\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\497d5313d9e60343ed902fa14600c398\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\497d5313d9e60343ed902fa14600c398\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\eb4d5e9477425209c19de86c662cab21\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\eb4d5e9477425209c19de86c662cab21\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5e7d134f6c6774488ccd531d2bafc06c\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5e7d134f6c6774488ccd531d2bafc06c\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\822895ce12056940d603f119c3dd6fc8\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\822895ce12056940d603f119c3dd6fc8\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\0d777924aafdd8b9b407d97ff8d67ab5\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\0d777924aafdd8b9b407d97ff8d67ab5\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4886a4dc19d116feb21d873419c53c4d\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4886a4dc19d116feb21d873419c53c4d\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\845edc6508f9e3e35fea6aaeae2aaf2b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\845edc6508f9e3e35fea6aaeae2aaf2b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\8944fcebff4517b4e4fff5a20e8cf93b\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\8944fcebff4517b4e4fff5a20e8cf93b\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c353612084810f6cce5792fb4187c474\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c353612084810f6cce5792fb4187c474\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\af4c02bdb7492b65e8c45c0177bf6778\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\af4c02bdb7492b65e8c45c0177bf6778\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a4b7a47eff9aeeffc694b38d092a47f8\workspace\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a4b7a47eff9aeeffc694b38d092a47f8\workspace\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Medicine Reminder for Family App\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#com.example.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.medicinereminder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

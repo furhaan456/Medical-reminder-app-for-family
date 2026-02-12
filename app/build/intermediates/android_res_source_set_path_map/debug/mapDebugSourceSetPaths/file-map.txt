@@ -1,0 +1,35 @@
+com.example.medicinereminder.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-0 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\03dc36e3b816cc4d924e0e2993718580\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.medicinereminder.app-lifecycle-livedata-core-2.6.1-1 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\16c414cf9a7028973a814ec147850b16\workspace\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.medicinereminder.app-jetified-activity-1.8.0-2 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1d8ce143651a182dc9e6afe7068aed55\workspace\transformed\jetified-activity-1.8.0\res
+com.example.medicinereminder.app-jetified-emoji2-1.2.0-3 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\1f604f8678cd431d1223993df4398fe9\workspace\transformed\jetified-emoji2-1.2.0\res
+com.example.medicinereminder.app-lifecycle-runtime-2.6.1-4 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\2104518f93d34e3a6f54671f77d793f5\workspace\transformed\lifecycle-runtime-2.6.1\res
+com.example.medicinereminder.app-jetified-lifecycle-process-2.6.1-5 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\34b51e7617609649e8a9cc55cd5bb23d\workspace\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.medicinereminder.app-constraintlayout-2.1.4-6 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4b8e25ff93b6cf58f3d9809675969fc3\workspace\transformed\constraintlayout-2.1.4\res
+com.example.medicinereminder.app-material-1.11.0-7 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\4fe8e68c2f1cd99982fd7c817b5d38da\workspace\transformed\material-1.11.0\res
+com.example.medicinereminder.app-jetified-core-ktx-1.9.0-8 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\505a7959842485567223d4d158c993ea\workspace\transformed\jetified-core-ktx-1.9.0\res
+com.example.medicinereminder.app-appcompat-1.6.1-9 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\58d307561ee9dad1ba6600f2a46daa22\workspace\transformed\appcompat-1.6.1\res
+com.example.medicinereminder.app-jetified-emoji2-views-helper-1.2.0-10 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5d04c4aa27ba01619e9b2f82fbee0ec7\workspace\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.medicinereminder.app-cardview-1.0.0-11 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\5e7d134f6c6774488ccd531d2bafc06c\workspace\transformed\cardview-1.0.0\res
+com.example.medicinereminder.app-fragment-1.3.6-12 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\75edd4f1dfb0468742abd6fb7b324690\workspace\transformed\fragment-1.3.6\res
+com.example.medicinereminder.app-core-runtime-2.2.0-13 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\845edc6508f9e3e35fea6aaeae2aaf2b\workspace\transformed\core-runtime-2.2.0\res
+com.example.medicinereminder.app-coordinatorlayout-1.1.0-14 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\94ba21b5add9e74d6ffff556bf3b48e4\workspace\transformed\coordinatorlayout-1.1.0\res
+com.example.medicinereminder.app-jetified-annotation-experimental-1.3.0-15 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a4b7a47eff9aeeffc694b38d092a47f8\workspace\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.medicinereminder.app-recyclerview-1.1.0-16 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\a9435a4aa9a4c43bf4b4b00998143686\workspace\transformed\recyclerview-1.1.0\res
+com.example.medicinereminder.app-jetified-appcompat-resources-1.6.1-17 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b1d694c75661e872a5da53aa1b4b6179\workspace\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.medicinereminder.app-jetified-startup-runtime-1.1.1-18 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\b34ec65816c5917d6a9f95bcf8216921\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.example.medicinereminder.app-jetified-viewpager2-1.0.0-19 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\c31402226ebd87fde9203c7f8e1e14de\workspace\transformed\jetified-viewpager2-1.0.0\res
+com.example.medicinereminder.app-lifecycle-livedata-2.6.1-20 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\ce8f3cfea629d847973b26e1b139db48\workspace\transformed\lifecycle-livedata-2.6.1\res
+com.example.medicinereminder.app-transition-1.2.0-21 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\cfd4610921634c3530e80d9b938515de\workspace\transformed\transition-1.2.0\res
+com.example.medicinereminder.app-jetified-profileinstaller-1.3.0-22 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\d6a30f39761ef2857a37550469f4ec17\workspace\transformed\jetified-profileinstaller-1.3.0\res
+com.example.medicinereminder.app-core-1.9.0-23 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e15dbd4823cfc40aa4b3820f9c3b3231\workspace\transformed\core-1.9.0\res
+com.example.medicinereminder.app-drawerlayout-1.1.1-24 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\e9bf0609ca31797651524d3a4ea0d954\workspace\transformed\drawerlayout-1.1.1\res
+com.example.medicinereminder.app-lifecycle-viewmodel-2.6.1-25 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\fa420bd87ea88813595cdf2032a535e4\workspace\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.medicinereminder.app-jetified-savedstate-1.2.1-26 C:\Users\Furhaan\.gradle\caches\9.2.1\transforms\feee501efd2271567b98bc8700e00717\workspace\transformed\jetified-savedstate-1.2.1\res
+com.example.medicinereminder.app-pngs-27 D:\Medicine Reminder for Family App\app\build\generated\res\pngs\debug
+com.example.medicinereminder.app-resValues-28 D:\Medicine Reminder for Family App\app\build\generated\res\resValues\debug
+com.example.medicinereminder.app-updated_navigation_xml-29 D:\Medicine Reminder for Family App\app\build\generated\updated_navigation_xml\debug
+com.example.medicinereminder.app-packageDebugResources-30 D:\Medicine Reminder for Family App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.medicinereminder.app-packageDebugResources-31 D:\Medicine Reminder for Family App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.medicinereminder.app-debug-32 D:\Medicine Reminder for Family App\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.medicinereminder.app-debug-33 D:\Medicine Reminder for Family App\app\src\debug\res
+com.example.medicinereminder.app-main-34 D:\Medicine Reminder for Family App\app\src\main\res

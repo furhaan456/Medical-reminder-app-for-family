@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_illustration_hero.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\illustration_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_medicine_placeholder.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_medicine_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.medicinereminder.app-debug-31:/layout_activity_add_medicine.xml.flat",
+        "source": "com.example.medicinereminder.app-main-33:/layout/activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_bg_gradient_header.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\bg_gradient_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_add_medicine.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\layout_item_medicine.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_bg_button_rounded.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\bg_button_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_profile_placeholder.xml.flat",
+        "source": "C:\\Users\\Furhaan\\.gradle\\daemon\\9.2.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_profile_placeholder.xml"
+    }
+]

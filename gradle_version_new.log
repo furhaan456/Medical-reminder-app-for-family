@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.RuntimeException: Timeout of 120000 reached waiting for exclusive access to file: C:\Users\Furhaan\.gradle\wrapper\dists\gradle-8.7-bin\bhs2wmbdwecv87pi65oeuq5iu\gradle-8.7-bin.zip
+	at org.gradle.wrapper.GradleWrapperMain.main(SourceFile:71)

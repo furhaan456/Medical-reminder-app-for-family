@@ -1,0 +1,8 @@
+<resources>
+
+    <style name="Theme.MedicineReminder"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize here if needed -->
+    </style>
+
+</resources>
