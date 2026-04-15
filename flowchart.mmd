@@ -1,0 +1,62 @@
+flowchart TD
+    %% Define Styles
+    style Frontend fill:#E1F5FE,stroke:#0288D1,stroke-width:2px,color:#01579B
+    style Backend fill:#E8F5E9,stroke:#388E3C,stroke-width:2px,color:#1B5E20
+    style Database fill:#FFF3E0,stroke:#F57C00,stroke-width:2px,color:#E65100
+    style UI fill:#FFFFFF,stroke:#BDBDBD,stroke-width:1px
+
+    %% Subgraphs representing the 3-Tier Architecture
+    subgraph Frontend ["ANDROID CLIENT (Java & XML)"]
+        UI_Login(["Login / Signup UI"])
+        UI_Dash(["Dashboard UI (MainActivity)"])
+        UI_AddMed(["Add/Edit Medicine UI"])
+        
+        Session["SessionManager (JWT)"]
+        Retrofit{"Retrofit API Service"}
+        Alarm["Android AlarmManager"]
+        Receiver["ReminderReceiver (Broadcast)"]
+    end
+
+    subgraph Backend ["NODE.JS BACKEND (Express.js)"]
+        Router_Auth["Auth Routes (/api/auth)"]
+        Router_Med["Medicine Routes (/api/medicines)"]
+        Router_Upload["Upload Routes (/api/upload)"]
+        
+        Ctrl_Auth["authController (bcrypt hash)"]
+        Ctrl_Med["medicineController (CRUD logic)"]
+        Ctrl_Upload["uploadController (Multer Storage)"]
+    end
+
+    subgraph Database ["DATABASE (MongoDB)"]
+        DB_Users[("Users Collection (User.js)")]
+        DB_Meds[("Medicines Collection (Medicine.js)")]
+    end
+
+    %% User Action Flow
+    UI_Login -- "Enter Credentials" --> Retrofit
+    UI_AddMed -- "Input name, dosage, time" --> Retrofit
+    UI_Dash -- "Fetch Daily Schedule" --> Retrofit
+    UI_AddMed -- "Upload Prescription Image" --> Retrofit
+
+    %% API Request Flow (HTTP)
+    Retrofit -- "POST /login | /register" --> Router_Auth
+    Retrofit -- "GET/POST/PUT/DELETE /medicines" --> Router_Med
+    Retrofit -- "POST (multipart) /upload" --> Router_Upload
+
+    %% Backend Controller Logic
+    Router_Auth --> Ctrl_Auth
+    Router_Med --> Ctrl_Med
+    Router_Upload --> Ctrl_Upload
+
+    %% Database Interaction
+    Ctrl_Auth -- "Validate & Save User Info" --> DB_Users
+    Ctrl_Med -- "Query/Save BSON Document" --> DB_Meds
+
+    %% Responses & Local Device Alarms
+    DB_Users -- "Return User Token (JWT)" --> Session
+    Session -.->|"Attach Bearer Token"| Retrofit
+    DB_Meds -- "Return Scheduled JSON Array" --> UI_Dash
+    
+    UI_Dash -- "Extract Time & Register Intent" --> Alarm
+    Alarm -- "Device Wakes at Exact Time" --> Receiver
+    Receiver -- "Trigger Auditory Ringtone Notification" --> UI_Dash

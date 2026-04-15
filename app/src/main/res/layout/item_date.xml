@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item_date.xml — Single day item in the horizontal date strip -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="44dp"
+    android:layout_height="68dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginHorizontal="4dp">
+
+    <!-- Day letter: M T W T F S S -->
+    <TextView
+        android:id="@+id/tv_day_letter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="M"
+        android:textSize="12sp"
+        android:textColor="@color/text_light"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Date number inside a circle (blue when selected) -->
+    <TextView
+        android:id="@+id/tv_date_number"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:gravity="center"
+        android:text="1"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark" />
+
+</LinearLayout>

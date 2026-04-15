@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="badge_daily_bg">#1B3D1C</color>
+    <color name="badge_daily_text">#81C784</color>
+    <color name="card_bg">#1E1E2E</color>
+    <color name="dashboard_background">#121212</color>
+    <color name="primary_blue">#82B1FF</color>
+    <color name="text_dark">#EFEFEF</color>
+    <color name="text_light">#AAAAAA</color>
+    <color name="white">#1E1E2E</color>
+    <style name="Theme.MedicineReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dark_primary_blue</item>
+        <item name="colorPrimaryVariant">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSurface">@color/dark_card_bg</item>
+        <item name="colorOnSurface">@color/dark_text_primary</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+
+        
+        <item name="colorAppBackground">@color/dark_background</item>
+        <item name="colorCardBackground">@color/dark_card_bg</item>
+        <item name="colorTextPrimary">@color/dark_text_primary</item>
+        <item name="colorTextSecondary">@color/dark_text_secondary</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <!-- Dark / Night Theme overrides -->
+    <style name="Theme.MedicineReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dark_primary_blue</item>
+        <item name="colorPrimaryVariant">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSurface">@color/dark_card_bg</item>
+        <item name="colorOnSurface">@color/dark_text_primary</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+
+        <!-- Custom attributes — Dark values -->
+        <item name="colorAppBackground">@color/dark_background</item>
+        <item name="colorCardBackground">@color/dark_card_bg</item>
+        <item name="colorTextPrimary">@color/dark_text_primary</item>
+        <item name="colorTextSecondary">@color/dark_text_secondary</item>
+    </style>
+</resources>

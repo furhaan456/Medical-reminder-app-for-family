@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    values-night/colors.xml
+    Android automatically uses THIS file when Dark Mode is active.
+    We override the same color NAMES used in the layouts — no layout changes needed.
+-->
+<resources>
+    <!-- Backgrounds -->
+    <color name="dashboard_background">#121212</color>
+    <color name="card_bg">#1E1E2E</color>
+    <color name="white">#1E1E2E</color>
+
+    <!-- Text -->
+    <color name="text_dark">#EFEFEF</color>
+    <color name="text_light">#AAAAAA</color>
+
+    <!-- Accent -->
+    <color name="primary_blue">#82B1FF</color>
+
+    <!-- Badge -->
+    <color name="badge_daily_bg">#1B3D1C</color>
+    <color name="badge_daily_text">#81C784</color>
+</resources>

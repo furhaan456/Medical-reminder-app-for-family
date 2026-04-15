@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- drawable-night/bg_gradient_header.xml — Dark mode header gradient -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="#1A1A2E"
+        android:endColor="#121212"
+        android:angle="270" />
+</shape>

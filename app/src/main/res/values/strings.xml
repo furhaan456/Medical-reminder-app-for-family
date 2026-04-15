@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mendi</string>
+    <string name="app_subtitle">Pill reminder in your pocket</string>
+    <string name="no_medicines_added">No added medications</string>
+    <string name="no_medicines_subtitle">Here will be your medication schedule for the day</string>
+    <string name="add_medication">Add new medication</string>
+    <string name="how_do_you_feel">How do you feel today?</string>
+    <string name="upcoming_reminders">Upcoming Reminders</string>
+    <string name="morning">Morning</string>
+    <string name="noon">Noon</string>
+    <string name="evening">Evening</string>
+    <string name="medication_statistics">Medication statistics</string>
+    <string name="progress">Progress</string>
+    <string name="skipped">Skipped</string>
+
+    <!-- Legacy strings used by activity_add_medicine.xml — DO NOT REMOVE -->
+    <string name="medicine_name_hint">Medicine name</string>
+    <string name="dosage_hint">Dosage (e.g. 1 capsule)</string>
+    <string name="time_label">Reminder Time</string>
+    <string name="save">Save Medicine</string>
+</resources>
+

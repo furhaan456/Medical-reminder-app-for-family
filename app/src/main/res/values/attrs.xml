@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/attrs.xml — Custom theme attributes for light/dark switching -->
+<resources>
+    <attr name="colorAppBackground" format="color"/>
+    <attr name="colorCardBackground" format="color"/>
+    <attr name="colorTextPrimary" format="color"/>
+    <attr name="colorTextSecondary" format="color"/>
+    <attr name="colorHeaderGradientStart" format="color"/>
+</resources>
